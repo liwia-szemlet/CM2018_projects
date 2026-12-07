@@ -1,0 +1,8 @@
+"question","result"
+"Mean shift between assays?","p = 0.552"
+"Overall agreement (ICC A,1)","0.44 [0.34; 0.54], poor"
+"Best pair: limits of agreement","X1-X4: -0.01 ± 0.49"
+"Worst pair: limits of agreement","X2-X5: 0.06 ± 1.05"
+"Most / least precise assay (error SD)","X4 0.17 / X2 0.40"
+"Equal precision across assays?","Friedman p = 3.8e-07"
+"Agreement at 5 ng/mL (Fleiss kappa)","0.17"

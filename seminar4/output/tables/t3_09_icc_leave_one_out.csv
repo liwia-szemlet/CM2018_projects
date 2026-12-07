@@ -1,0 +1,8 @@
+"set","icc","lower","upper","interpretation"
+"All five",0.437,0.344,0.536,"poor"
+"Without X1",0.382,0.279,0.491,"poor"
+"Without X2",0.556,0.46,0.65,"moderate"
+"Without X3",0.422,0.32,0.529,"poor"
+"Without X4",0.406,0.303,0.513,"poor"
+"Without X5",0.443,0.341,0.548,"poor"
+"X4 + X1 + X3",0.635,0.536,0.724,"moderate"

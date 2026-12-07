@@ -1,0 +1,4 @@
+"model","type","unit","icc","lower","upper","p_value","interpretation"
+"twoway","agreement","single",0.437,0.344,0.536,8.15998452061742e-30,"poor"
+"twoway","consistency","single",0.436,0.343,0.535,8.15998452061748e-30,"poor"
+"twoway","agreement","average",0.795,0.724,0.852,8.15998452061742e-30,"good"

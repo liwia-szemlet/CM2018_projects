@@ -1,0 +1,3 @@
+"test","statistic","df","p_value"
+"Repeated-measures ANOVA",0.76,"4, 396",0.552
+"Friedman test",3.189,"4",0.527

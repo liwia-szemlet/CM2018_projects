@@ -1,0 +1,25 @@
+# raw course data - stays on my computer
+data/
+raw/
+**/Data_*.csv
+**/data_t*.csv
+
+# R / Positron session files
+.Rhistory
+.RData
+.Rproj.user/
+.positron/
+*.Rproj
+
+# reports and drafts
+*.docx
+*.pdf
+*.pptx
+
+# environment and secrets
+*.yml
+.env
+.Renviron
+
+# system files
+.DS_Store
